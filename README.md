@@ -52,8 +52,7 @@
 | الملف | الوصف |
 |---|---|
 | `Saudi_RealEstate_Dashboard.pbix` | ملف Power BI الكامل (افتحه في Power BI Desktop) |
-| `saudi_realestate.csv` | مجموعة البيانات المصدر |
-| `screenshots/` | لقطات للوحة |
+| `saudi_realestate.csv` | مصدر مجموعة البيانات |
 | `تحليل_المشروع.md` | وثيقة التحليل التفصيلية |
 
 ---
@@ -68,4 +67,3 @@
 ## 👤 المؤلف | Author
 **فارس عبدالله الغامدي** | Fares Abdullah Alghamdi
 علوم الحاسب — جامعة جدة | Computer Science, University of Jeddah
-مرشّح شهادة Microsoft PL-300 (Power BI Data Analyst)
